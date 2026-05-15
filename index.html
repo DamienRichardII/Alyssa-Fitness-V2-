@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Alyssa Fitness — Coaching fitness personnalisé, musculation et personal training pour femmes. Un accompagnement humain, progressif et adapté à ta vie." />
+  <title>Alyssa Fitness — Le coaching qui s'adapte à ta vie</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════
+       HEADER STICKY
+  ═══════════════════════════════════════════ -->
+  <header class="header" id="header">
+    <div class="header__inner container">
+
+      <a href="index.html" class="header__logo" aria-label="Alyssa Fitness — Accueil">
+        <img src="../alyssa-fitness-logo-rose.jpeg" alt="Alyssa Fitness" class="logo-img" width="44" height="44" />
+      </a>
+
+      <nav class="header__nav" role="navigation" aria-label="Navigation principale">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Accueil</a></li>
+          <li><a href="coaching.html" class="nav-link">Coaching</a></li>
+          <li><a href="a-propos.html" class="nav-link">À propos</a></li>
+          <li><a href="methode.html" class="nav-link">Méthode</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a href="contact.html" class="btn btn--primary btn--sm header__cta">
+        Réserver un appel
+        <span class="btn-icon">📞</span>
+      </a>
+
+      <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Menu mobile">
+      <ul class="mobile-nav-list">
+        <li><a href="index.html" class="mobile-nav-link">Accueil</a></li>
+        <li><a href="coaching.html" class="mobile-nav-link">Coaching</a></li>
+        <li><a href="a-propos.html" class="mobile-nav-link">À propos</a></li>
+        <li><a href="methode.html" class="mobile-nav-link">Méthode</a></li>
+        <li><a href="contact.html" class="mobile-nav-link">Contact</a></li>
+        <li>
+          <a href="contact.html" class="btn btn--primary mobile-cta">Réserver un appel</a>
+        </li>
+      </ul>
+    </div>
+  </header>
+
+
+  <!-- ═══════════════════════════════════════════
+       HERO
+  ═══════════════════════════════════════════ -->
+  <section class="hero" id="accueil" aria-label="Section hero">
+    <div class="hero__bg">
+      <div class="hero__img-placeholder" role="img" aria-label="Coach Alyssa dans son studio fitness lumineux"></div>
+      <div class="hero__overlay"></div>
+    </div>
+
+    <div class="hero__content container">
+      <h1 class="hero__title reveal">Le coaching qui<br/>s'adapte à ta vie</h1>
+
+      <div class="hero__actions reveal">
+        <a href="coaching.html" class="btn btn--primary btn--lg">
+          Commencer mon coaching
+          <svg class="btn-arrow" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="methode.html" class="btn btn--ghost btn--lg">Découvrir la méthode</a>
+      </div>
+
+      <button class="hero__video-btn reveal" aria-label="Lancer la vidéo de présentation">
+        <span class="play-circle">
+          <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5"/><polygon points="10,8 16,12 10,16" fill="currentColor"/></svg>
+        </span>
+        <span class="play-label">Lecture vidéo</span>
+      </button>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+       PROMESSE
+  ═══════════════════════════════════════════ -->
+  <section class="section section--white" id="promesse" aria-label="Notre promesse">
+    <div class="container">
+      <h2 class="section-title reveal">
+        Un coaching pensé pour <em>ton corps</em>,<br/>
+        <em>ton rythme</em> et ta vie.
+      </h2>
+
+      <div class="cards-grid cards-grid--3">
+
+        <article class="card reveal">
+          <div class="card__icon">
+            <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="16" r="8" stroke="#E98780" stroke-width="2"/><path d="M8 42c0-8.837 7.163-16 16-16s16 7.163 16 16" stroke="#E98780" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3 class="card__title">Coaching personnalisé</h3>
+          <p class="card__text">Un programme adapté à tes objectifs, ton niveau et ton quotidien.</p>
+        </article>
+
+        <article class="card reveal">
+          <div class="card__icon">
+            <svg viewBox="0 0 48 48" fill="none"><rect x="4" y="20" width="8" height="8" rx="2" stroke="#E98780" stroke-width="2"/><rect x="36" y="20" width="8" height="8" rx="2" stroke="#E98780" stroke-width="2"/><line x1="12" y1="24" x2="18" y2="24" stroke="#E98780" stroke-width="2" stroke-linecap="round"/><line x1="30" y1="24" x2="36" y2="24" stroke="#E98780" stroke-width="2" stroke-linecap="round"/><rect x="18" y="18" width="12" height="12" rx="2" stroke="#E98780" stroke-width="2"/></svg>
+          </div>
+          <h3 class="card__title">Musculation & tonification</h3>
+          <p class="card__text">Des séances efficaces pour sculpter ton corps et gagner en force durablement.</p>
+        </article>
+
+        <article class="card reveal">
+          <div class="card__icon">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M24 8c-8 0-14 5.5-14 12 0 4.5 2.5 8.5 6.5 10.5L16 42l8-4 8 4-2.5-11.5C33.5 28.5 36 24.5 36 20c0-6.5-6-12-12-12z" stroke="#E98780" stroke-width="2" stroke-linejoin="round"/><path d="M20 22l2.5 2.5L28 17" stroke="#E98780" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 class="card__title">Suivi humain</h3>
+          <p class="card__text">Un accompagnement bienveillant à chaque étape de ta transformation.</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+       À PROPOS (version courte)
+  ═══════════════════════════════════════════ -->
+  <section class="section section--beige" id="apropos" aria-label="À propos d'Alyssa">
+    <div class="container">
+      <div class="about-grid">
+
+        <div class="about-text reveal">
+          <p class="section-eyebrow">À propos</p>
+          <h2 class="section-title section-title--left">
+            Moi, c'est <em>Alyssa.</em>
+          </h2>
+          <p class="about-body">Passionnée par le corps humain et la transformation physique, j'accompagne les femmes qui veulent se sentir bien dans leur corps et dans leur tête.</p>
+          <p class="about-body">Mon objectif&nbsp;: t'aider à reprendre confiance, à te dépasser et à construire une routine qui te ressemble, sans pression ni frustration.</p>
+
+          <div class="about-badge">
+            <svg viewBox="0 0 24 24" fill="none" width="20" height="20"><path d="M9 12l2 2 4-4M20.618 5.984A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622C17.176 19.29 21 14.591 21 9c0-1.052-.12-2.076-.382-3.016z" stroke="#E98780" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>Coach certifiée CQP — Musculation & Personal Training</span>
+          </div>
+
+          <div class="section-cta" style="text-align:left; margin-top:28px;">
+            <a href="a-propos.html" class="btn btn--outline">
+              En savoir plus sur Alyssa
+              <svg class="btn-arrow" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="about-photo reveal">
+          <div class="photo-placeholder" role="img" aria-label="Portrait d'Alyssa, coach fitness"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+       COACHING — APERÇU
+  ═══════════════════════════════════════════ -->
+  <section class="section section--white" id="coaching" aria-label="Programmes de coaching">
+    <div class="container">
+      <h2 class="section-title reveal">Choisis l'accompagnement qui te correspond.</h2>
+
+      <div class="cards-grid cards-grid--4">
+
+        <article class="card card--programme reveal">
+          <div class="card__icon">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M24 8l2 6h6l-5 3.5 2 6L24 20l-5 3.5 2-6L16 14h6l2-6z" stroke="#E98780" stroke-width="1.8" stroke-linejoin="round"/><path d="M12 38c0-6.627 5.373-12 12-12s12 5.373 12 12" stroke="#E98780" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </div>
+          <h3 class="card__title">Remise en forme</h3>
+          <p class="card__text">Retrouve ton énergie, ta mobilité et ton bien-être au quotidien.</p>
+          <a href="contact.html" class="btn btn--outline">Me renseigner</a>
+        </article>
+
+        <article class="card card--programme reveal">
+          <div class="card__icon">
+            <svg viewBox="0 0 48 48" fill="none"><rect x="4" y="20" width="8" height="8" rx="2" stroke="#E98780" stroke-width="1.8"/><rect x="36" y="20" width="8" height="8" rx="2" stroke="#E98780" stroke-width="1.8"/><line x1="12" y1="24" x2="18" y2="24" stroke="#E98780" stroke-width="2" stroke-linecap="round"/><line x1="30" y1="24" x2="36" y2="24" stroke="#E98780" stroke-width="2" stroke-linecap="round"/><rect x="18" y="18" width="12" height="12" rx="2" stroke="#E98780" stroke-width="1.8"/></svg>
+          </div>
+          <h3 class="card__title">Musculation</h3>
+          <p class="card__text">Développe ta force et sculpte ton corps en toute sécurité.</p>
+          <a href="contact.html" class="btn btn--outline">Me renseigner</a>
+        </article>
+
+        <article class="card card--programme reveal">
+          <div class="card__icon">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M24 6l3.5 10.5H38L29 23l3.5 10.5L24 27l-8.5 6.5L19 23l-9-6.5h10.5L24 6z" stroke="#E98780" stroke-width="1.8" stroke-linejoin="round"/><circle cx="24" cy="38" r="3" stroke="#E98780" stroke-width="1.8"/></svg>
+          </div>
+          <h3 class="card__title">Transformation physique</h3>
+          <p class="card__text">Des résultats visibles avec un suivi complet et motivant.</p>
+          <a href="contact.html" class="btn btn--outline">Me renseigner</a>
+        </article>
+
+        <article class="card card--programme reveal">
+          <div class="card__icon">
+            <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="14" r="7" stroke="#E98780" stroke-width="1.8"/><path d="M10 42c0-7.732 6.268-14 14-14s14 6.268 14 14" stroke="#E98780" stroke-width="1.8" stroke-linecap="round"/><path d="M34 20l2 2 4-4" stroke="#E98780" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 class="card__title">Coaching personnalisé</h3>
+          <p class="card__text">Un accompagnement 100% sur-mesure selon tes objectifs et ton mode de vie.</p>
+          <a href="contact.html" class="btn btn--outline">Me renseigner</a>
+        </article>
+
+      </div>
+
+      <div class="section-cta">
+        <a href="coaching.html" class="btn btn--ghost btn--lg">
+          Voir tous mes programmes
+          <svg class="btn-arrow" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+       MÉTHODE — APERÇU
+  ═══════════════════════════════════════════ -->
+  <section class="section section--beige" id="methode" aria-label="La méthode Alyssa">
+    <div class="container">
+      <h2 class="section-title reveal">
+        Une méthode <em>simple</em>, <em>humaine</em> et <em>efficace.</em>
+      </h2>
+
+      <div class="methode-timeline">
+
+        <div class="methode-step reveal">
+          <div class="methode-step__num">1</div>
+          <div class="methode-step__connector" aria-hidden="true"></div>
+          <h3 class="methode-step__title">Bilan initial</h3>
+          <p class="methode-step__text">On fait le point sur ta situation, tes objectifs et tes habitudes.</p>
+        </div>
+
+        <div class="methode-step reveal">
+          <div class="methode-step__num">2</div>
+          <div class="methode-step__connector" aria-hidden="true"></div>
+          <h3 class="methode-step__title">Plan personnalisé</h3>
+          <p class="methode-step__text">Je crée un programme adapté à ton corps et à ton quotidien.</p>
+        </div>
+
+        <div class="methode-step reveal">
+          <div class="methode-step__num">3</div>
+          <div class="methode-step__connector" aria-hidden="true"></div>
+          <h3 class="methode-step__title">Séances guidées</h3>
+          <p class="methode-step__text">Des séances efficaces, variées et adaptées à ton niveau.</p>
+        </div>
+
+        <div class="methode-step reveal">
+          <div class="methode-step__num">4</div>
+          <h3 class="methode-step__title">Suivi & ajustements</h3>
+          <p class="methode-step__text">On ajuste ensemble pour progresser de façon durable et motivante.</p>
+        </div>
+
+      </div>
+
+      <div class="section-cta">
+        <a href="methode.html" class="btn btn--outline">
+          Découvrir la méthode complète
+          <svg class="btn-arrow" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+       CONFIANCE
+  ═══════════════════════════════════════════ -->
+  <section class="section section--white" id="confiance" aria-label="Nos garanties">
+    <div class="container">
+      <h2 class="section-title reveal">
+        Un accompagnement <em>sérieux</em>, <em>certifié</em> et <em>bienveillant.</em>
+      </h2>
+
+      <div class="confiance-grid">
+
+        <article class="confiance-item reveal">
+          <div class="confiance-item__icon">
+            <div class="logo-monogram logo-monogram--sm">
+              <svg viewBox="0 0 48 48" fill="none"><polygon points="24,3 45,42 3,42" stroke="#E98780" stroke-width="3" fill="none" stroke-linejoin="round"/><line x1="12" y1="34" x2="36" y2="34" stroke="#E98780" stroke-width="3" stroke-linecap="round"/><polyline points="16,34 24,18 32,34" stroke="#E98780" stroke-width="2.5" fill="none" stroke-linejoin="round"/><line x1="19.5" y1="27" x2="28.5" y2="27" stroke="#E98780" stroke-width="2" stroke-linecap="round"/></svg>
+            </div>
+          </div>
+          <h3 class="confiance-item__title">Certifiée</h3>
+          <p class="confiance-item__text">Coach certifiée CQP en Musculation & Personal Training.</p>
+        </article>
+
+        <article class="confiance-item reveal">
+          <div class="confiance-item__icon">
+            <svg viewBox="0 0 48 48" fill="none" width="40" height="40"><path d="M40 20c0 12-16 24-16 24S8 32 8 20a16 16 0 0132 0z" stroke="#E98780" stroke-width="2" stroke-linejoin="round"/><circle cx="24" cy="20" r="5" stroke="#E98780" stroke-width="2"/></svg>
+          </div>
+          <h3 class="confiance-item__title">À l'écoute</h3>
+          <p class="confiance-item__text">Un accompagnement humain, adapté à tes besoins et ton rythme.</p>
+        </article>
+
+        <article class="confiance-item reveal">
+          <div class="confiance-item__icon">
+            <svg viewBox="0 0 48 48" fill="none" width="40" height="40"><polyline points="6,30 16,18 24,24 34,10 42,14" stroke="#E98780" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M36 10h6v6" stroke="#E98780" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 class="confiance-item__title">Progression durable</h3>
+          <p class="confiance-item__text">Des résultats concrets, sans régime extrême ni pression inutile.</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+       TÉMOIGNAGES
+  ═══════════════════════════════════════════ -->
+  <section class="section section--beige" id="temoignages" aria-label="Témoignages clientes">
+    <div class="container">
+      <h2 class="section-title reveal">Elles ont commencé à leur rythme.</h2>
+
+      <div class="testimonials-wrapper">
+        <div class="testimonials-track" id="testimonialsTrack">
+
+          <article class="testimonial-card reveal">
+            <div class="testimonial-card__header">
+              <div class="avatar" aria-hidden="true">C</div>
+              <div>
+                <p class="testimonial-card__name">Camille R.</p>
+                <div class="stars" aria-label="5 étoiles sur 5">
+                  <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                </div>
+              </div>
+            </div>
+            <p class="testimonial-card__text">"Alyssa a changé ma vision du sport. Grâce à son accompagnement, j'ai retrouvé confiance en moi et du plaisir à m'entraîner&nbsp;!"</p>
+          </article>
+
+          <article class="testimonial-card reveal">
+            <div class="testimonial-card__header">
+              <div class="avatar" aria-hidden="true">L</div>
+              <div>
+                <p class="testimonial-card__name">Laura D.</p>
+                <div class="stars" aria-label="5 étoiles sur 5">
+                  <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                </div>
+              </div>
+            </div>
+            <p class="testimonial-card__text">"Les séances sont adaptées, motivantes et jamais répétitives. Je me sens plus forte et plus épanouie chaque jour."</p>
+          </article>
+
+          <article class="testimonial-card reveal">
+            <div class="testimonial-card__header">
+              <div class="avatar" aria-hidden="true">M</div>
+              <div>
+                <p class="testimonial-card__name">Manon B.</p>
+                <div class="stars" aria-label="5 étoiles sur 5">
+                  <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                </div>
+              </div>
+            </div>
+            <p class="testimonial-card__text">"Un coaching bienveillant et efficace. Alyssa est toujours là, à l'écoute, et elle m'aide à me dépasser."</p>
+          </article>
+
+        </div>
+
+        <div class="testimonials-dots" id="testimonialsDots" aria-label="Navigation témoignages">
+          <button class="dot dot--active" data-index="0" aria-label="Témoignage 1"></button>
+          <button class="dot" data-index="1" aria-label="Témoignage 2"></button>
+          <button class="dot" data-index="2" aria-label="Témoignage 3"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+       CTA FINAL
+  ═══════════════════════════════════════════ -->
+  <section class="section--cta" id="cta-final" aria-label="Prise de contact">
+    <div class="cta-watermark" aria-hidden="true">AF</div>
+
+    <div class="container cta-inner">
+      <div class="cta-visual reveal">
+        <div class="cta-photo-placeholder" role="img" aria-label="Alyssa, coach fitness"></div>
+      </div>
+
+      <div class="cta-content reveal">
+        <h2 class="cta-title">Prête à reprendre le contrôle de ton corps&nbsp;?</h2>
+        <p class="cta-text">Commence par un premier échange. On définit ensemble tes objectifs et l'accompagnement le plus adapté.</p>
+        <div class="cta-actions">
+          <a href="contact.html" class="btn btn--primary btn--lg">
+            Réserver un appel
+            <span class="btn-icon">📞</span>
+          </a>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="btn btn--ghost btn--lg">
+            Écrire sur Instagram
+            <svg class="btn-icon-svg" viewBox="0 0 24 24" fill="none" width="18" height="18"><rect x="2" y="2" width="20" height="20" rx="5" ry="5" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer__grid">
+
+      <div class="footer__brand">
+        <a href="index.html" class="footer__logo-link" aria-label="Alyssa Fitness">
+          <img src="../alyssa-fitness-logo-rose.jpeg" alt="Alyssa Fitness" class="logo-img logo-img--footer" width="48" height="48" />
+        </a>
+        <p class="footer__tagline">Coaching fitness personnalisé, musculation et personal training.</p>
+        <div class="footer__social">
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="Instagram Alyssa Fitness">
+            <svg viewBox="0 0 24 24" fill="none" width="20" height="20"><rect x="2" y="2" width="20" height="20" rx="5" ry="5" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+          </a>
+          <a href="mailto:contact@alyssafitness.fr" class="footer__social-link" aria-label="Email Alyssa Fitness">
+            <svg viewBox="0 0 24 24" fill="none" width="20" height="20"><rect x="2" y="4" width="20" height="16" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M2 8l10 7 10-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <nav class="footer__nav-col" aria-label="Navigation footer">
+        <h4 class="footer__col-title">Navigation</h4>
+        <ul>
+          <li><a href="index.html" class="footer__link">Accueil</a></li>
+          <li><a href="coaching.html" class="footer__link">Coaching</a></li>
+          <li><a href="a-propos.html" class="footer__link">À propos</a></li>
+          <li><a href="methode.html" class="footer__link">Méthode</a></li>
+          <li><a href="contact.html" class="footer__link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer__nav-col" aria-label="Accompagnements">
+        <h4 class="footer__col-title">Mes accompagnements</h4>
+        <ul>
+          <li><a href="coaching.html" class="footer__link">Remise en forme</a></li>
+          <li><a href="coaching.html" class="footer__link">Musculation</a></li>
+          <li><a href="coaching.html" class="footer__link">Transformation physique</a></li>
+          <li><a href="coaching.html" class="footer__link">Coaching personnalisé</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__contact-col">
+        <h4 class="footer__col-title">Contact</h4>
+        <ul>
+          <li>
+            <svg viewBox="0 0 20 20" fill="none" width="16"><rect x="1" y="3" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M1 7l9 6 9-6" stroke="currentColor" stroke-width="1.5"/></svg>
+            <a href="mailto:contact@alyssafitness.fr" class="footer__link">contact@alyssafitness.fr</a>
+          </li>
+          <li>
+            <svg viewBox="0 0 20 20" fill="none" width="16"><path d="M4 2h3l1.5 4-2 1.5c1 2 3 4 5 5L13 10.5l4 1.5v3c0 1-1 2-2 2C7 17 3 10 3 4c0-1 1-2 2-2z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+            <span>06 23 45 67 89</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="footer__instagram-col">
+        <h4 class="footer__col-title">Instagram</h4>
+        <div class="footer__insta-grid" aria-label="Aperçu Instagram">
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="insta-thumb" aria-label="Photo Instagram 1"><div class="insta-placeholder insta-placeholder--1"></div></a>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="insta-thumb" aria-label="Photo Instagram 2"><div class="insta-placeholder insta-placeholder--2"></div></a>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="insta-thumb" aria-label="Photo Instagram 3"><div class="insta-placeholder insta-placeholder--3"></div></a>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="insta-thumb" aria-label="Photo Instagram 4"><div class="insta-placeholder insta-placeholder--4"></div></a>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="insta-thumb" aria-label="Photo Instagram 5"><div class="insta-placeholder insta-placeholder--5"></div></a>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="insta-thumb" aria-label="Photo Instagram 6"><div class="insta-placeholder insta-placeholder--6"></div></a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p class="footer__copyright">© 2025 Alyssa Fitness — Tous droits réservés.</p>
+        <div class="footer__legal">
+          <a href="#" class="footer__link">Mentions légales</a>
+          <span aria-hidden="true">•</span>
+          <a href="#" class="footer__link">Politique de confidentialité</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

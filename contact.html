@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Alyssa Fitness — Contacte-moi pour un premier échange gratuit. On définit ensemble tes objectifs et le programme le plus adapté." />
+  <title>Contact — Alyssa Fitness</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════
+       HEADER STICKY
+  ═══════════════════════════════════════════ -->
+  <header class="header" id="header">
+    <div class="header__inner container">
+
+      <a href="index.html" class="header__logo" aria-label="Alyssa Fitness — Accueil">
+        <img src="../alyssa-fitness-logo-rose.jpeg" alt="Alyssa Fitness" class="logo-img" width="44" height="44" />
+      </a>
+
+      <nav class="header__nav" role="navigation" aria-label="Navigation principale">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Accueil</a></li>
+          <li><a href="coaching.html" class="nav-link">Coaching</a></li>
+          <li><a href="a-propos.html" class="nav-link">À propos</a></li>
+          <li><a href="methode.html" class="nav-link">Méthode</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a href="contact.html" class="btn btn--primary btn--sm header__cta">
+        Réserver un appel
+        <span class="btn-icon">📞</span>
+      </a>
+
+      <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Menu mobile">
+      <ul class="mobile-nav-list">
+        <li><a href="index.html" class="mobile-nav-link">Accueil</a></li>
+        <li><a href="coaching.html" class="mobile-nav-link">Coaching</a></li>
+        <li><a href="a-propos.html" class="mobile-nav-link">À propos</a></li>
+        <li><a href="methode.html" class="mobile-nav-link">Méthode</a></li>
+        <li><a href="contact.html" class="mobile-nav-link">Contact</a></li>
+        <li>
+          <a href="contact.html" class="btn btn--primary mobile-cta">Réserver un appel</a>
+        </li>
+      </ul>
+    </div>
+  </header>
+
+
+  <!-- ═══════════════════════════════════════════
+       HERO INTERNE
+  ═══════════════════════════════════════════ -->
+  <section class="hero hero--inner" aria-label="Contact — en-tête">
+    <div class="container hero__inner-content">
+      <p class="section-eyebrow">Prenons contact</p>
+      <h1 class="hero__inner-title">Prête à commencer&nbsp;?</h1>
+      <p class="hero__inner-text">Écris-moi pour un premier échange. On définit ensemble tes objectifs et l'accompagnement le plus adapté à ta situation.</p>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+       CONTACT — INFOS + FORMULAIRE
+  ═══════════════════════════════════════════ -->
+  <section class="section section--white" id="contact-section" aria-label="Formulaire de contact">
+    <div class="container">
+
+      <div class="contact-grid">
+
+        <!-- Informations de contact -->
+        <div class="contact-info reveal">
+          <p class="section-eyebrow">Me contacter</p>
+          <h2 class="section-title section-title--left">
+            Parlons de<br/><em>tes objectifs.</em>
+          </h2>
+          <p class="about-body">Pas de prise de tête. Juste un échange simple et humain pour voir si on est faites pour travailler ensemble — sans engagement.</p>
+
+          <div class="contact-items">
+
+            <div class="contact-item">
+              <div class="contact-item__icon">
+                <svg viewBox="0 0 24 24" fill="none" width="20" height="20"><rect x="2" y="4" width="20" height="16" rx="2" stroke="#E98780" stroke-width="1.5"/><path d="M2 8l10 7 10-7" stroke="#E98780" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </div>
+              <div>
+                <p class="contact-item__label">Email</p>
+                <a href="mailto:contact@alyssafitness.fr" class="contact-item__value">contact@alyssafitness.fr</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item__icon">
+                <svg viewBox="0 0 24 24" fill="none" width="20" height="20"><path d="M5 4h4l1.5 4.5-2 2c1.2 2.4 3.6 4.8 6 6l2-2 4.5 1.5V20c0 .55-.45 1-1 1C9.39 21 3 14.61 3 5c0-.55.45-1 1-1z" stroke="#E98780" stroke-width="1.5" stroke-linejoin="round"/></svg>
+              </div>
+              <div>
+                <p class="contact-item__label">Téléphone</p>
+                <a href="tel:+33623456789" class="contact-item__value">06 23 45 67 89</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item__icon">
+                <svg viewBox="0 0 24 24" fill="none" width="20" height="20"><rect x="2" y="2" width="20" height="20" rx="5" ry="5" stroke="#E98780" stroke-width="1.5"/><circle cx="12" cy="12" r="4" stroke="#E98780" stroke-width="1.5"/><circle cx="17.5" cy="6.5" r="1" fill="#E98780"/></svg>
+              </div>
+              <div>
+                <p class="contact-item__label">Instagram</p>
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="contact-item__value">@alyssafitness</a>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="contact-reassurance">
+            <svg viewBox="0 0 24 24" fill="none" width="16" height="16"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5"/><path d="M12 8v4l3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            Réponse sous 24 à 48h.
+          </div>
+        </div>
+
+
+        <!-- Formulaire -->
+        <div class="reveal">
+          <div class="contact-form-wrap">
+            <h3>Envoie-moi un message</h3>
+            <p>Remplis ce formulaire et je te répondrai dans les plus brefs délais.</p>
+
+            <form id="contactForm" novalidate>
+              <div class="form-grid">
+
+                <div class="form-grid--2">
+                  <div class="form-group">
+                    <label class="form-label" for="nom">Prénom</label>
+                    <input class="form-input" type="text" id="nom" name="nom" placeholder="Ton prénom" autocomplete="given-name" />
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="email">Email</label>
+                    <input class="form-input" type="email" id="email" name="email" placeholder="ton@email.fr" autocomplete="email" />
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="objectif">Ton objectif</label>
+                  <select class="form-select" id="objectif" name="objectif">
+                    <option value="" disabled selected>Choisis ton objectif principal</option>
+                    <option value="remise-forme">Remise en forme / Retrouver de l'énergie</option>
+                    <option value="musculation">Musculation / Prendre du muscle</option>
+                    <option value="transformation">Transformation physique complète</option>
+                    <option value="personnalise">Coaching personnalisé sur-mesure</option>
+                    <option value="autre">Autre / Je ne sais pas encore</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="message">Ton message</label>
+                  <textarea class="form-textarea" id="message" name="message" placeholder="Dis-moi où tu en es, ce que tu cherches, tes questions..."></textarea>
+                </div>
+
+                <div class="form-submit-wrap">
+                  <button type="submit" class="btn btn--primary btn--lg" style="width:100%; justify-content:center;">
+                    Envoyer ma demande
+                    <svg class="btn-arrow" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </button>
+                </div>
+
+              </div>
+            </form>
+
+            <!-- Message de confirmation (affiché après envoi) -->
+            <div class="form-success" id="formSuccess" role="alert" aria-live="polite">
+              <div class="form-success__icon">
+                <svg viewBox="0 0 24 24" fill="none" width="28" height="28"><path d="M9 12l2 2 4-4" stroke="#E98780" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="10" stroke="#E98780" stroke-width="1.5"/></svg>
+              </div>
+              <p class="form-success__title">Message envoyé !</p>
+              <p class="form-success__text">Merci pour ton message. Je te réponds sous 24 à 48h. À très vite !</p>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer__grid">
+
+      <div class="footer__brand">
+        <a href="index.html" class="footer__logo-link" aria-label="Alyssa Fitness">
+          <img src="../alyssa-fitness-logo-rose.jpeg" alt="Alyssa Fitness" class="logo-img logo-img--footer" width="48" height="48" />
+        </a>
+        <p class="footer__tagline">Coaching fitness personnalisé, musculation et personal training.</p>
+        <div class="footer__social">
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="Instagram Alyssa Fitness">
+            <svg viewBox="0 0 24 24" fill="none" width="20" height="20"><rect x="2" y="2" width="20" height="20" rx="5" ry="5" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+          </a>
+          <a href="mailto:contact@alyssafitness.fr" class="footer__social-link" aria-label="Email Alyssa Fitness">
+            <svg viewBox="0 0 24 24" fill="none" width="20" height="20"><rect x="2" y="4" width="20" height="16" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M2 8l10 7 10-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <nav class="footer__nav-col" aria-label="Navigation footer">
+        <h4 class="footer__col-title">Navigation</h4>
+        <ul>
+          <li><a href="index.html" class="footer__link">Accueil</a></li>
+          <li><a href="coaching.html" class="footer__link">Coaching</a></li>
+          <li><a href="a-propos.html" class="footer__link">À propos</a></li>
+          <li><a href="methode.html" class="footer__link">Méthode</a></li>
+          <li><a href="contact.html" class="footer__link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer__nav-col" aria-label="Accompagnements">
+        <h4 class="footer__col-title">Mes accompagnements</h4>
+        <ul>
+          <li><a href="coaching.html" class="footer__link">Remise en forme</a></li>
+          <li><a href="coaching.html" class="footer__link">Musculation</a></li>
+          <li><a href="coaching.html" class="footer__link">Transformation physique</a></li>
+          <li><a href="coaching.html" class="footer__link">Coaching personnalisé</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__contact-col">
+        <h4 class="footer__col-title">Contact</h4>
+        <ul>
+          <li>
+            <svg viewBox="0 0 20 20" fill="none" width="16"><rect x="1" y="3" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M1 7l9 6 9-6" stroke="currentColor" stroke-width="1.5"/></svg>
+            <a href="mailto:contact@alyssafitness.fr" class="footer__link">contact@alyssafitness.fr</a>
+          </li>
+          <li>
+            <svg viewBox="0 0 20 20" fill="none" width="16"><path d="M4 2h3l1.5 4-2 1.5c1 2 3 4 5 5L13 10.5l4 1.5v3c0 1-1 2-2 2C7 17 3 10 3 4c0-1 1-2 2-2z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+            <span>06 23 45 67 89</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="footer__instagram-col">
+        <h4 class="footer__col-title">Instagram</h4>
+        <div class="footer__insta-grid" aria-label="Aperçu Instagram">
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="insta-thumb" aria-label="Photo Instagram 1"><div class="insta-placeholder insta-placeholder--1"></div></a>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="insta-thumb" aria-label="Photo Instagram 2"><div class="insta-placeholder insta-placeholder--2"></div></a>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="insta-thumb" aria-label="Photo Instagram 3"><div class="insta-placeholder insta-placeholder--3"></div></a>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="insta-thumb" aria-label="Photo Instagram 4"><div class="insta-placeholder insta-placeholder--4"></div></a>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="insta-thumb" aria-label="Photo Instagram 5"><div class="insta-placeholder insta-placeholder--5"></div></a>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="insta-thumb" aria-label="Photo Instagram 6"><div class="insta-placeholder insta-placeholder--6"></div></a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p class="footer__copyright">© 2025 Alyssa Fitness — Tous droits réservés.</p>
+        <div class="footer__legal">
+          <a href="#" class="footer__link">Mentions légales</a>
+          <span aria-hidden="true">•</span>
+          <a href="#" class="footer__link">Politique de confidentialité</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
